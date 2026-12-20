@@ -1,0 +1,9 @@
+{
+  "name": "chatgenius-by-mcowino",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ChatGenius SaaS customer support platform — Vercel, Apps Script, Sheets, OpenAI, Resend and IntaSend",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "vercel dev", "check": "node --check public/assets/app.js" }
+}
